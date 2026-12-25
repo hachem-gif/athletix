@@ -1,0 +1,6 @@
+{
+  "name": "ATHLETIX",
+  "description": "منصة اللياقة البدنية والرياضة الشاملة مع مدرب جري شخصي لسباق 10 كم، تتبع التمارين، التغذية، وتحليل التقدم.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
